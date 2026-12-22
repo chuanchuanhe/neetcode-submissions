@@ -1,0 +1,9 @@
+class Solution:
+    def searchMatrix(self, matrix: List[List[int]], target: int) -> bool:
+        # brute force 
+        for i in range (0, len(matrix)):
+            for j in range(0, len(matrix[0])):
+                if matrix[i][j] == target:
+                    return True 
+        
+        return False  
